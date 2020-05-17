@@ -6,7 +6,7 @@ The walking skeleton - the initial version of our website.
 * Sign In
 * Sign Up
 * Change Password
-* Data list
+* Data list (includes prediction - **sirna**)
 * Data submit
 
 ![](https://github.com/luckytianpeng/UOW-CSCI992-Spring-2019-Team-B/blob/9cf16a829f57de2bf3786bdeac2570698c55f1d5/src/upload_files/images/PI%20-%20Team%20B%2C%20CSCI991%20Project%20Spring%202019%2C%20UOW%20-%20Mozilla%20Firefox%2027_04_2020%2012_30_47%20AM.png)
