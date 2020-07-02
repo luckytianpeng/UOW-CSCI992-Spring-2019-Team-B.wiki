@@ -17,6 +17,6 @@ The walking skeleton - the initial version of our website.
 
 ![](https://github.com/luckytianpeng/UOW-CSCI992-Spring-2019-Team-B/blob/9cf16a829f57de2bf3786bdeac2570698c55f1d5/src/upload_files/images/PI%20-%20Team%20B%2C%20CSCI991%20Project%20Spring%202019%2C%20UOW%20-%20Mozilla%20Firefox%2027_04_2020%2012_31_48%20AM.png)
 
-![](https://github.com/luckytianpeng/UOW-CSCI992-Spring-2019-Team-B/blob/develop/src/upload_files/images/file%20list%20-%20Mozilla%20Firefox%2017_05_2020%209_24_01%20PM.png)
-
 ![](https://github.com/luckytianpeng/UOW-CSCI992-Spring-2019-Team-B/blob/develop/src/upload_files/images/file%20list%20-%20Mozilla%20Firefox%2017_05_2020%209_25_15%20PM.png)
+
+![](https://github.com/luckytianpeng/UOW-CSCI992-Spring-2019-Team-B/blob/develop/src/upload_files/images/file%20list%20-%20Mozilla%20Firefox%202_07_2020%206_27_53%20PM.png)
